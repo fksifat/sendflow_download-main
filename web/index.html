@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SendFlow &mdash; Download</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="icon" type="image/x-icon" href="./icon.ico" />
+    <style>
+      body {
+        background: radial-gradient(circle at top left, #1d2a4a, #0f172a);
+        color: #e2e8f0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      nav.navbar {
+        background: rgba(15, 23, 42, 0.8);
+        backdrop-filter: blur(6px);
+      }
+      .brand-icon {
+        width: 28px;
+        height: 28px;
+        border-radius: 6px;
+        object-fit: contain;
+      }
+      .hero {
+        padding: 6rem 0 4rem;
+        text-align: center;
+      }
+      .hero h1 {
+        font-weight: 700;
+      }
+      .card {
+        background-color: rgba(15, 23, 42, 0.85);
+        border: 1px solid rgba(148, 163, 184, 0.15);
+        color: inherit;
+      }
+      .btn-accent {
+        background: linear-gradient(135deg, #4c6ef5, #7f9dff);
+        border: none;
+        color: #fff;
+        box-shadow: 0 0.5rem 1.5rem rgba(76, 110, 245, 0.35);
+      }
+      footer {
+        margin-top: auto;
+        padding: 2.5rem 0;
+        background: rgba(15, 23, 42, 0.8);
+        text-align: center;
+        color: #94a3b8;
+      }
+      .text-muted {
+        color: #cbd5e1 !important;
+      }
+      a {
+        color: #91a7ff;
+      }
+      a:hover {
+        color: #c4d0ff;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center fw-semibold" href="#">
+          <img src="./main_logo_t.png" alt="SendFlow logo" class="brand-icon me-2" />
+          <span>SendFlow</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#download">Download</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="manual.html">User Manual</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero" id="download">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <h1 class="display-4 mb-3">SendFlow for Desktop</h1>
+            <p class="lead mb-4">
+              Streamline your campaigns, personalize outreach, and keep credentials secure. Download the latest SendFlow build and start sending in minutes.
+            </p>
+            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+              <a class="btn btn-lg btn-accent px-4" href="https://github.com/farhankabirsifat/SendFlow/releases/latest/download/SendFlow-Setup.exe">Download for Windows (.exe)</a>
+              <a class="btn btn-outline-light btn-lg px-4" href="manual.html">Read the User Manual</a>
+            </div>
+            <p class="text-muted mt-4 mb-2" style="font-size: 0.9rem;">
+              ⚠️ Windows may show a SmartScreen warning for unsigned software. Click "More info" → "Run anyway" to install. <a href="https://github.com/farhankabirsifat/SendFlow/blob/main/SMARTSCREEN_WARNING.md" style="color: #91a7ff;">Why?</a>
+            </p>
+            <p class="text-muted" style="font-size: 0.9rem;">
+              Need another platform or older releases? Contact <a href="mailto:rabitsoft.official@gmail.com">rabitsoft.official@gmail.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <h3 class="h5">Guided Setup</h3>
+              <p class="mb-0">
+                Capture SMTP credentials, app passwords, and signatures with an intuitive first-time setup wizard designed for non-technical senders.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <h3 class="h5">Bulk &amp; Personalized Modes</h3>
+              <p class="mb-0">
+                Send identical campaigns to large lists or craft personalized messages powered by CSV, TSV, Excel, or JSON data sources.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <h3 class="h5">Secure by Design</h3>
+              <p class="mb-0">
+                App-specific passwords are stored in the system keychain with optional TLS/SSL enforcement for compliant delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="card p-4 p-lg-5">
+              <h2 class="h3 mb-3">Before You Download</h2>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-transparent text-light border-secondary">
+                  <strong>Prerequisites:</strong> Windows 10/11, Python runtime optional if you only use the packaged build.
+                </li>
+                <li class="list-group-item bg-transparent text-light border-secondary">
+                  <strong>App Passwords:</strong> Follow the <a href="manual.html#app-passwords">manual instructions</a> or jump straight to the <a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener">Gmail app password page</a>.
+                </li>
+                <li class="list-group-item bg-transparent text-light border-secondary">
+                  <strong>Data Formats:</strong> Prepare CSV/TSV/Excel/JSON files with an <code>email</code> column. See templates in the manual.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p class="mb-0">&copy; <span id="year"></span> RabitSoft Ltd. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
